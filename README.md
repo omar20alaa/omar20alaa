@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to SW Eng ع الرايق 👋</h1>
+<h1 align="center">Welcome to My Software Engineering World 👋❤️</h1>
 <p align="center">
   <img src="https://i.imgur.com/pC76H4g.png" alt="Channel Logo" width="600"  />
 </p>
@@ -8,16 +8,8 @@
 <p align="center">
   <em>
     Building apps that power 90,000+ merchants.<br />
-Specializing in fintech, utilities, e-commerce, and high-performance Android systems.
+    Specializing in fintech, utilities, e-commerce, and high-performance Android systems.
   </em>
-</p>
-
----
-
-<p align="center">
-  <a href="https://www.youtube.com/@sw_eng" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-SUBSCRIBE-red?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
 </p>
 
 ---
@@ -54,69 +46,14 @@ Specializing in fintech, utilities, e-commerce, and high-performance Android sys
 
 ---
 
-##  Focused On
+## Focused On
 
--  POS Integrations & Secure Financial Apps  
--  Jetpack Compose & Android Jetpack  
--  APK Optimization & App Performance  
--  Real-time communication via **WebSockets / SignalR**  
--  Dependency Injection (Dagger Hilt), REST APIs, Firebase  
--  Clean Code, Design Patterns, & SOLID Principles  
-
----
-
-## Featured YouTube Videos
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=nzOsJzD3svQ" target="_blank">
-    <img src="https://img.youtube.com/vi/nzOsJzD3svQ/mqdefault.jpg" width="250" alt="Jetpack Compose Video" />
-  </a>
-  <a href="https://www.youtube.com/watch?v=cflNZi4amLw" target="_blank">
-    <img src="https://img.youtube.com/vi/cflNZi4amLw/mqdefault.jpg" width="250" alt="POS Integration" />
-  </a>
-  <a href="https://www.youtube.com/watch?v=6kjz9tGwY8I" target="_blank">
-    <img src="https://img.youtube.com/vi/6kjz9tGwY8I/mqdefault.jpg" width="250" alt="ViewModel Jetpack" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=4oQsQk24zf4" target="_blank">
-    <img src="https://img.youtube.com/vi/4oQsQk24zf4/mqdefault.jpg" width="250" alt="RecyclerView Animation" />
-  </a>
-  <a href="https://www.youtube.com/watch?v=I44g1af1frM" target="_blank">
-    <img src="https://img.youtube.com/vi/I44g1af1frM/mqdefault.jpg" width="250" alt="Secure Card Integration" />
-  </a>
-  <a href="https://www.youtube.com/watch?v=m_fmZPM0PmQ" target="_blank">
-    <img src="https://img.youtube.com/vi/m_fmZPM0PmQ/mqdefault.jpg" width="250" alt="New Video Replacement" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=HrsrYm2jMm0" target="_blank">
-    <img src="https://img.youtube.com/vi/HrsrYm2jMm0/mqdefault.jpg" width="250" alt="Video Title 2" />
-  </a>
-  <a href="https://www.youtube.com/watch?v=tmrHrZZgQ2U" target="_blank">
-    <img src="https://img.youtube.com/vi/tmrHrZZgQ2U/mqdefault.jpg" width="250" alt="Video Title 3" />
-  </a>
-  <a href="https://www.youtube.com/watch?v=EBsP7Yx5hUg" target="_blank">
-    <img src="https://img.youtube.com/vi/EBsP7Yx5hUg/mqdefault.jpg" width="250" alt="New Added Video" />
-  </a>
-</p>
-
----
-
-## Explore Playlists
-
-- **Utilities (Electricity - Water - Gas) - بالعربي**  
-  [▶️ Watch Now](https://www.youtube.com/playlist?list=PLExON8teahsPpThvcP6rYEPbZvdsy5pTm)
-
-- **FinTech - بالعربي**  
-  [▶️ Watch Now](https://www.youtube.com/playlist?list=PLExON8teahsMhVk5JWPDKxCWVN0W9tn2P)
-
-- **OOP - بالعربي**  
-  [▶️ Watch Now](https://www.youtube.com/playlist?list=PLExON8teahsNrl2hPdM2VjIwUrpdvPOMc)
-
-- **Most Common Used Design Patterns - بالعربي**  
-  [▶️ Watch Now](https://www.youtube.com/playlist?list=PLExON8teahsNAjyygQtiTP0p1RB5b1Dcp)
+- POS Integrations & Secure Financial Apps  
+- Jetpack Compose & Android Jetpack  
+- APK Optimization & App Performance  
+- Real-time communication via **WebSockets / SignalR**  
+- Dependency Injection (Dagger Hilt), REST APIs, Firebase  
+- Clean Code, Design Patterns, & SOLID Principles  
 
 ---
 
