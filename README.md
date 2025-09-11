@@ -1,7 +1,4 @@
 <h1 align="center">Welcome to My Software Engineering World 👋❤️</h1>
-<p align="center">
-  <img src="https://i.imgur.com/pC76H4g.png" alt="Channel Logo" width="600"  />
-</p>
 
 <h3 align="center">Senior Software Engineer | Android & POS Expert (8 years)</h3>
 
