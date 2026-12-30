@@ -1,4 +1,4 @@
-# \<h1 align="center">Omar Alaa | Senior Android Engineer 👋\</h1>
+<h1 align="center">Omar Alaa | Senior Android Engineer 👋\</h1>
 
 \<h3 align="center">Android Engineering | FinTech | Card Payment Acceptance | EMV\</h3>
 
