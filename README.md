@@ -37,21 +37,24 @@
 ## Tech I Love
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Card_Payments-EMV-0052CC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Payment_Security-RKI%20%7C%20HSM-673AB7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Smart_Cards-APDU%20%7C%20ISO_7816-607D8B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Protocol-ISO_8583-795548?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/POS-PAX%20%7C%20Sunmi%20%7C%20MobiWire-E91E63?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Encryption-AES%20%7C%20RSA-607D8B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Card_Payment_Acceptance-1E3A8A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EMV-1E3A8A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VISA-1A56DB?style=for-the-badge&logo=visa&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mastercard-EB001B?style=for-the-badge&logo=mastercard&logoColor=white" />
+  <img src="https://img.shields.io/badge/PCI_DSS-334155?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Retrofit-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Room-4CAF50?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RKI-5B4BDB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HSM-5B4BDB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ISO_8583-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/APDU_%7C_ISO_7816-0F766E?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/POS_Terminals-334155?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NFC-334155?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AES_%7C_RSA-334155?style=for-the-badge" />
 </p>
 
 ---
