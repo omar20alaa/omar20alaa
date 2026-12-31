@@ -10,16 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/omar20alaa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/omar-alaa-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@sw_eng"><img src="https://img.shields.io/badge/Software_Engineering-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@DebugWithDuck"><img src="https://img.shields.io/badge/Debug_Duck-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://medium.com/@omar_alaa"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+ <a href="https://www.linkedin.com/in/omar-alaa-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+ <a href="https://www.linkedin.com/in/debug-duck/">  <img src="https://img.shields.io/badge/Debug_Duck_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+ <a href="https://medium.com/@omar_alaa"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
 </p>
 
 ---
 
-## 💼 What I Bring to the Table
+## What I Bring to the Table
 
 - **9+ years** of experience developing Android applications for mobile and POS systems.
 - Developed **32+ Android applications** and showcased **130+ projects** on GitHub.
@@ -39,21 +37,21 @@
 ## Tech I Love
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Retrofit-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Room-4CAF50?style=for-the-badge" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Card_Payments-EMV-0052CC?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Payment_Security-RKI%20%7C%20HSM-673AB7?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Smart_Cards-APDU%20%7C%20ISO_7816-607D8B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Protocol-ISO_8583-795548?style=for-the-badge" />
   <img src="https://img.shields.io/badge/POS-PAX%20%7C%20Sunmi%20%7C%20MobiWire-E91E63?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Encryption-AES%20%7C%20RSA-607D8B?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Retrofit-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Room-4CAF50?style=for-the-badge" />
 </p>
 
 ---
