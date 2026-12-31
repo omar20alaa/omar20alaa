@@ -103,15 +103,9 @@
 ## Technical Content & Knowledge Sharing
 
 <p align="center">
-  <a href="https://www.youtube.com/@sw_eng">
-    <img src="https://img.shields.io/badge/Software_Engineering-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://www.youtube.com/@DebugWithDuck">
-    <img src="https://img.shields.io/badge/Debug_Duck-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@omar_alaa">
-    <img src="https://img.shields.io/badge/Technical_Articles-Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
+  <a href="https://www.youtube.com/@sw_eng"><img src="https://img.shields.io/badge/Software_Engineering-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@DebugWithDuck"><img src="https://img.shields.io/badge/Debug_Duck-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://medium.com/@omar_alaa"><img src="https://img.shields.io/badge/Technical_Articles-Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
 </p>
 
 <p align="center">
