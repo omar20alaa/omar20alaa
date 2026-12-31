@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
- <a href="https://www.linkedin.com/in/omar-alaa-/"><img src="https://img.shields.io/badge/Omar_Alaa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+ <a href="https://www.linkedin.com/in/omar-alaa-/"><img src="https://img.shields.io/badge/Omar_Alaa_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
  <a href="https://www.linkedin.com/in/debug-duck/">  <img src="https://img.shields.io/badge/Debug_Duck_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
  <a href="https://medium.com/@omar_alaa"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
 </p>
