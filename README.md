@@ -87,15 +87,9 @@
 ## Explore My Work
 
 <p align="center">
-  <a href="https://github.com/omar20alaa" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/GitHub-130%2B_Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/omar20alaa/ProblemSolving" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/Problem_Solving-87%2B_Problems-2563EB?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://drive.google.com/file/d/1VpTZC4uE0HiGAJMaYV94yzOcrbcjgsjY/view?usp=sharing" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/Android_Apps-32%2B_Projects-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  </a>
+  <a href="https://github.com/omar20alaa" style="text-decoration:none;"> <img src="https://img.shields.io/badge/GitHub-130%2B_Projects-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/omar20alaa/ProblemSolving" style="text-decoration:none;"><img src="https://img.shields.io/badge/Problem_Solving-87%2B_Problems-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1VpTZC4uE0HiGAJMaYV94yzOcrbcjgsjY/view?usp=sharing" style="text-decoration:none;"> <img src="https://img.shields.io/badge/Android_Apps-32%2B_Projects-3DDC84?style=for-the-badge&logo=android&logoColor=white"</a>
 </p>
 
 ---
