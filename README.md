@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/omar-alaa-/">
+  <a href="https://www.linkedin.com/in/omar-alaa-/" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/debug-duck/">
+  <a href="https://www.linkedin.com/in/debug-duck/" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/Debug_Duck-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://medium.com/@omar_alaa">
+  <a href="https://medium.com/@omar_alaa" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
 </p>
